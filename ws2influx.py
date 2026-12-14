@@ -178,7 +178,7 @@ if __name__ == "__main__":
     LOG_FORMAT = '%(asctime)s | %(levelname)-8s | %(message)s'
     LOG_FILE = os.getenv("LOG_FILE")
     LOG_LEVEL = os.getenv("LOG_LEVEL")
-    logging.basicConfig(level="INFO", filename=LOG_FILE, format=LOG_FORMAT)
+    logging.basicConfig(level=LOG_LEVEL, filename=LOG_FILE, format=LOG_FORMAT)
     logger = logging.getLogger(__name__)
 
     DRY_RUN = (os.getenv("DRY_RUN") == "true")
